@@ -1,5 +1,17 @@
-# Cattle-Website-MERN
-A full-stack cattle website built with the MERN stack. Includes a modern landing page, about us section, products page with dynamic listings, and an secure admin panel for adding, editing, and managing product data.
+# Cattle Farm Management Website (MERN)
 
+A full-stack MERN-based web application for a cattle farm, designed to showcase livestock as products and provide an admin interface for managing listings.
 
-# will be updated shortly - awaiting FINALS to get over!
+## Planned Features
+- Modern landing and informational pages (About, Contact)
+- Product-style animal listings with dynamic data
+- Secure admin panel for managing livestock data
+- RESTful backend with MongoDB
+
+## Tech Stack
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+
+> This project is currently under active development.
