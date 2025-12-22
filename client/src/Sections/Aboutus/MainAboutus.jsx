@@ -3,7 +3,7 @@ import React from "react";
 const MainAboutus = () => {
   return (
     <div>
-      <p className="text-xl font-bold">
+      <p className="text-xl font-bold p-16">
         Lorem Ipsum is simply dummy text of the printing and typesetting
         industry. Lorem Ipsum has been the industry's standard dummy text ever
         since the 1500s, when an unknown printer took a galley of type and

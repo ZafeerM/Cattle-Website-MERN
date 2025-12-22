@@ -9,7 +9,7 @@ import CinematicHero from "./Sections/Hero/CinematicHero";
 const App = () => {
   return (
     <>
-      <div className="bg-slate-400">
+      <div className="bg-black text-white">
         {/* <MainHero /> */}
         {/* <AnimatedHero /> */}
         <CinematicHero />
